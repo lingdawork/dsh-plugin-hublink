@@ -5,7 +5,7 @@
 > 单机五件一次装齐（空港/账本/航油/黑匣子/机库）：`dsh plugin --profile web add @lingda-ai/dsh-plugin-skyport-kit`；塔台与链路单独装。
 > **能力边界**：本身不产出看板，看板在 Hub 控制台；零运行时依赖。
 >
-> 同套件：[账本](https://github.com/lingda-ai/dsh-plugin-ledger) · [航油](https://github.com/lingda-ai/dsh-plugin-quota) · [黑匣子](https://github.com/lingda-ai/dsh-plugin-replay) · [塔台](https://github.com/lingda-ai/dsh-plugin-tower) · [链路](https://github.com/lingda-ai/dsh-plugin-hublink) · [机库](https://github.com/lingda-ai/dsh-plugin-vault) · [空港](https://github.com/lingda-ai/dsh-plugin-skyport)
+> 同套件：[账本](https://github.com/lingdawork/dsh-plugin-ledger) · [航油](https://github.com/lingdawork/dsh-plugin-quota) · [黑匣子](https://github.com/lingdawork/dsh-plugin-replay) · [塔台](https://github.com/lingdawork/dsh-plugin-tower) · [链路](https://github.com/lingdawork/dsh-plugin-hublink) · [机库](https://github.com/lingdawork/dsh-plugin-vault) · [空港](https://github.com/lingdawork/dsh-plugin-skyport)
 >
 > *Suite: cost, budget, replay, watch, audit relay, rollback and one overview pane — one price table, one audit trail. Works standalone on one machine; cross-machine aggregation and central policy require the Hub console (via `hublink`).*
 
@@ -13,6 +13,8 @@
 > **收录声明 / Listing statement**：本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
 > This project authorizes DSH Plugin (https://dsh-plugin.org/) to list this repository and display its plugin information.
 > 分类 / Category：集成与连接（`integration`）
+
+> 仓库已迁至 `github.com/lingdawork/dsh-plugin-hublink`。npm 包名不变（`dsh-plugin-hublink`），已发布版本可继续安装。
 >
 > 包名：`dsh-plugin-hublink`（2026-12-18 起改为无 scope 包名；旧包 `@lingda-ai/dsh-plugin-hublink` 已弃用，settings 里的旧配置键仍兼容）。
 
@@ -20,11 +22,11 @@
 
 ## 在 DSH Desktop 里长什么样
 
-![空港套件五个面板的位置](https://cdn.jsdelivr.net/gh/lingda-ai/dsh-plugin-hublink@main/docs/assets/panel-map.png)
+![空港套件五个面板的位置](https://cdn.jsdelivr.net/gh/lingdawork/dsh-plugin-hublink@main/docs/assets/panel-map.png)
 
 > 布局示意：链路本身不占面板，它把面板背后的用量、策略与权限判定送往 Hub；在空港驾驶舱里体现为数据来源。真实渲染随版本与窗口宽度调整。
 
-和它常一起装的是：[空港](https://github.com/lingda-ai/dsh-plugin-skyport) 与 [账本](https://github.com/lingda-ai/dsh-plugin-ledger)；单机面板侧可先用元包 [空港套件](https://github.com/lingda-ai/dsh-plugin-skyport-kit)。
+和它常一起装的是：[空港](https://github.com/lingdawork/dsh-plugin-skyport) 与 [账本](https://github.com/lingdawork/dsh-plugin-ledger)；单机面板侧可先用元包 [空港套件](https://github.com/lingdawork/dsh-plugin-skyport-kit)。
 
 ## 它做什么
 
@@ -204,7 +206,7 @@ e2e 用真 HTTP + 真文件跑完整链路：纳管 → 采集 → 投递 → �
 ## 装不上？进群
 
 - 微信搜一搜公众号 **「林正深研」**（ID `linzhengview`），关注后回复 **「群」** 拿入群方式（公众号码是静态码，不会过期）
-- 用法问题请开 [Discussions](https://github.com/lingda-ai/dsh-desktop/discussions)，答案能被搜到，不用在群里反复问
+- 用法问题请开 [Discussions](https://github.com/lingdawork/dsh-desktop/discussions)，答案能被搜到，不用在群里反复问
 
 ## 许可
 
